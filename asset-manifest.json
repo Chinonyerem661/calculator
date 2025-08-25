@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/calculator/static/css/main.39842336.css",
+    "main.js": "/calculator/static/js/main.eefd949e.js",
+    "index.html": "/calculator/index.html",
+    "main.39842336.css.map": "/calculator/static/css/main.39842336.css.map",
+    "main.eefd949e.js.map": "/calculator/static/js/main.eefd949e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.39842336.css",
+    "static/js/main.eefd949e.js"
+  ]
+}
